@@ -13,16 +13,16 @@
 
 ## Icons
 `icon` property list
-- iconMan
-- iconManMedic
-- iconManEngineer
-- iconManExplosive
-- iconManRecon
-- iconManVirtual
-- iconManAT
-- iconManLeader
-- iconManMG
-- iconManOfficer
+- `"iconMan`"
+- `"iconManMedic"`
+- `"iconManEngineer"`
+- `"iconManExplosive"`
+- `"iconManRecon"`
+- `"iconManVirtual"`
+- `"iconManAT"`
+- `"iconManLeader"`
+- `"iconManMG"`
+- `"iconManOfficer"`
 
 ## Identity Types
 `identityTypes[]` property list
