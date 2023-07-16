@@ -29,7 +29,8 @@
 
 Multiple Heads can be used in the array.    
 `identityTypes[] = {"Head_African", "Head_Asian", "Head_Russian", Head_TK", "LanguagePOL_F"};`    
-Would result in Africans, Asians, Russians, Middle-Easterners who only speak Polish.
+Would result in Africans, Asians, Russians, Middle-Easterners who only speak Polish.    
+**Note: Only one speaking language can be used at a time.**
 
 **Languages**:
  - `"LanguageCHI_F"` (Chinese)
