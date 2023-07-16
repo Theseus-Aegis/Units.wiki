@@ -67,13 +67,13 @@ Would result in Africans, Asians, Russians, Middle-Easterners who only speak Pol
  - `"RussianMen"`
  - `"EnglishMen"`
  - `"CzechMen"`
- - `"CivilianMen"`
- - `"TakistaniMen"`
+ - `"CivilianMen"` (Polish or Russian)
+ - `"TakistaniMen"` (Iraq)
  - `"GreekMen"`
- - `"CivMen"`
- - `"NATOMen"`
- - `"AfroMen"`
- - `"AsianMen"`
- - `"TanoanMen"`
+ - `"CivMen"` (Mixture of American, African, & Greek)
+ - `"NATOMen"` (American)
+ - `"AfroMen"` (African)
+ - `"AsianMen"` (Chinese)
+ - `"TanoanMen"` (French-African)
  - `"ChineseMen"`
- - `"EnochMen"`
+ - `"EnochMen"` (Polish)
