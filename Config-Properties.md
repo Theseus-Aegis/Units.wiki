@@ -27,7 +27,7 @@
 ## Identity Types
 `identityTypes[]` property list
 
-Multiple Heads can be used in the array.
+Multiple Heads can be used in the array.    
 `identityTypes[] = {"Head_African", "Head_Asian", "Head_Russian", Head_TK", "LanguagePOL_F"};`    
 Would result in Africans, Asians, Russians, Middle-Easterners who only speak Polish.
 
