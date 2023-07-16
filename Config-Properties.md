@@ -13,7 +13,7 @@
 
 ## Icons
 `icon` property list
-- `"iconMan`"
+- `"iconMan"`
 - `"iconManMedic"`
 - `"iconManEngineer"`
 - `"iconManExplosive"`
