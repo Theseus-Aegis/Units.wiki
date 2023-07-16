@@ -1,5 +1,5 @@
 ## Roles
-`role` property list:
+`role` property list
 - MissileSpecialist
 - Crewman
 - SpecialOperative
