@@ -1,1 +1,4 @@
-Welcome to the Units wiki!
+Units Wiki, it has precisely nothing on it at the moment.
+
+[Config Properties](https://github.com/Theseus-Aegis/Units/wiki/Config-Properties)    
+[Naming Conventions](https://github.com/Theseus-Aegis/Units/wiki/Naming-Conventions)
