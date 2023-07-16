@@ -12,6 +12,7 @@
 - `"SpecialOperative"`
 
 ## Traits
+`0` is disabled, `1` is enabled.
 - `engineer = 1;` (Repairing)
 - `attendant = 1;` (Medic)
 - `canDeactivateMines = 1;` (EOD)
