@@ -61,3 +61,19 @@ Would result in Africans, Asians, Russians, Middle-Easterners who only speak Pol
  - `"Head_TK_camo_arid"`
  - `"Head_TK_camo_lush"`
  - `"Head_TK_camo_semiarid"`
+
+## Names
+`genericNames` property
+ - `"RussianMen"`
+ - `"EnglishMen"`
+ - `"CzechMen"`
+ - `"CivilianMen"`
+ - `"TakistaniMen"`
+ - `"GreekMen"`
+ - `"CivMen"`
+ - `"NATOMen"`
+ - `"AfroMen"`
+ - `"AsianMen"`
+ - `"TanoanMen"`
+ - `"ChineseMen"`
+ - `"EnochMen"`
