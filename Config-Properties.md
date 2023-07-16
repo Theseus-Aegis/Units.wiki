@@ -1,28 +1,28 @@
 ## Roles
 `role` property list
-- `"MissileSpecialist"`
+- `"Assistant"`
+- `"CombatLifeSaver"`
 - `"Crewman"`
-- `"SpecialOperative"`
 - `"Grenadier"`
 - `"MachineGunner"`
-- `"CombatLifeSaver"`
+- `"Marksman"`
+- `"MissileSpecialist"`
 - `"Rifleman"`
 - `"Sapper"`
-- `"Marksman"`
-- `"Assistant"`
+- `"SpecialOperative"`
 
 ## Icons
 `icon` property list
 - `"iconMan"`
-- `"iconManMedic"`
+- `"iconManAT"`
 - `"iconManEngineer"`
 - `"iconManExplosive"`
-- `"iconManRecon"`
-- `"iconManVirtual"`
-- `"iconManAT"`
 - `"iconManLeader"`
+- `"iconManMedic"`
 - `"iconManMG"`
 - `"iconManOfficer"`
+- `"iconManRecon"`
+- `"iconManVirtual"`
 
 ## Identity Types
 `identityTypes[]` property list
@@ -31,7 +31,7 @@ Multiple Heads can be used in the array.
 `identityTypes[] = {"Head_African", "Head_Asian", "Head_Russian", Head_TK", "LanguagePOL_F"};`    
 Would result in Africans, Asians, Russians, Middle-Easterners who only speak Polish.
 
-Languages:
+**Languages**:
  - `"LanguageCHI_F"` (Chinese)
  - `"LanguageENG_F"` (English)
  - `"LanguageENGB_F"` (British English)
@@ -42,7 +42,7 @@ Languages:
  - `"LanguagePOL_F"` (Polish)
  - `"LanguageRUS_F"` (Russian)
 
-Heads:
+**Heads**:
  - `"Head_African"`
  - `"Head_Asian"`
  - `"Head_Enoch"`
