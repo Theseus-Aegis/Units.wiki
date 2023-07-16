@@ -11,6 +11,12 @@
 - `"Sapper"`
 - `"SpecialOperative"`
 
+## Traits
+- `engineer = 1;` (Repairing)
+- `attendant = 1;` (Medic)
+- `canDeactivateMines = 1;` (EOD)
+- `uavHacker = 1;` (UAV Control & Hacking)
+
 ## Icons
 `icon` property list
 - `"iconMan"`
