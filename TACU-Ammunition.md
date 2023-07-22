@@ -79,6 +79,8 @@ If the magazine classname on the left fits the gun, the one on the right will to
 |`CUP_12Rnd_45ACP_mk23`          | `TACU_Magazine_12Rnd_SOCOM`|
 
 ### SMG Magazines
+| Original Classname                    | AI Magazine |
+|:------------                   |------------------:|
 |`CUP_40Rnd_46x30_MP7`           | `TACU_Magazine_40Rnd_MP7`|
 |`CUP_30Rnd_45ACP_M3A1_BLK_M`    | `TACU_Magazine_30Rnd_M3A1`|
 |`CUP_30Rnd_45ACP_MAC10_M`       | `TACU_Magazine_30Rnd_MAC10`|
@@ -101,10 +103,14 @@ If the magazine classname on the left fits the gun, the one on the right will to
 |`CUP_30Rnd_Sa58_M`              | `TACU_Magazine_30Rnd_762_SA58`|
 
 ### Battle Rifle / Marksman Rifle Magazines
+| Original Classname                    | AI Magazine |
+|:------------                   |------------------:|
 |`CUP_20Rnd_762x51_FNFAL_M`      | `TACU_Magazine_20Rnd_762_FAL`|
 |`CUP_20Rnd_762x51_B_SCAR_bkl`   | `TACU_Magazine_20Rnd_762_SCARH`|
 
 ### Machine Gun Magazines
+| Original Classname                    | AI Magazine |
+|:------------                   |------------------:|
 |`CUP_45Rnd_TE4_LRT4_Green_Tracer_545x39_RPK74M_M` | `TACU_Magazine_45Rnd_545_AK`|
 |`CUP_60Rnd_545x39_AK74M_M`                        | `TACU_Magazine_60Rnd_545_AK`|
 |`CUP_100Rnd_556x45_BetaCMag_ar15`                 | `TACU_Magazine_100Rnd_556_AR15_BetaC`|
