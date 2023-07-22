@@ -4,6 +4,8 @@ AI have their own designated magazines.
 
 If the magazine classname on the left fits the gun, the one on the right will too.
 
+## Vanilla Magazines
+
 ### Handgun Magazines
 | Original Classname                    | AI Magazine |
 |:------------                   |------------------:|
