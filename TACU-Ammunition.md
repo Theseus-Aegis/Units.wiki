@@ -119,3 +119,4 @@ If the magazine classname on the left fits the gun, the one on the right will to
 |`CUP_100Rnd_556x45_BetaCMag`                      | `TACU_Magazine_100Rnd_556_G36_BetaC`|
 |`CUP_200Rnd_TE4_Green_Tracer_556x45_M249_Pouch`   | `TACU_Magazine_200Rnd_556_Pouch`|
 |`CUP_40Rnd_TE4_LRT4_Green_Tracer_762x39_RPK_M`    | `TACU_Magazine_40Rnd_762_AK`|
+|`CUP_100Rnd_TE4_LRT4_Red_Tracer_762x51_Belt_M`    | `TACU_Magazine_100Rnd_762_M240`|
