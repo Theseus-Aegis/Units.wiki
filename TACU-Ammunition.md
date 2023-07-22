@@ -62,5 +62,6 @@ If the magazine classname on the left fits the gun, the one on the right will to
 |`100Rnd_65x39_caseless_black_mag` | `TACU_Magazine_100Rnd_MX`|
 |`200Rnd_65x39_cased_Box`          | `TACU_Magazine_200Rnd_65_Box`|
 |`75rnd_762x39_AK12_Mag_F`         | `TACU_Magazine_75Rnd_762_AK`|
+|`150Rnd_762x51_Box`               | `TACU_Magazine_150Rnd_762_Box`|
 |`100Rnd_762x51_S77_Red_lxWS`      | `TACU_Magazine_100Rnd_762_SA77`|
 |`150Rnd_762x54_Box`               | `TACU_Magazine_150Rnd_Negev`|
