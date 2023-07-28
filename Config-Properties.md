@@ -85,3 +85,16 @@ Would result in Africans, Asians, Russians, Middle-Easterners who only speak Pol
  - `"TanoanMen"` (French-African)
  - `"ChineseMen"`
  - `"EnochMen"` (Polish)
+`TACU Names`
+ - `"TACU_AfghanNames"`
+ - `"TACU_AfricanNames"`
+ - `"TACU_BritishNames"`
+ - `"TACU_ChineseNames"`
+ - `"TACU_FrenchNames"`
+ - `"TACU_IranianNames"`
+ - `"TACU_PolishNames"`
+ - `"TACU_RussianNames"`
+ - `"TACU_SlovakianNames"`
+ - `"TACU_SomaliNames"`
+ - `"TACU_SouthAfricanNames"`
+ - `"TACU_SouthAmericanNames"`
