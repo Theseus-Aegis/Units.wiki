@@ -1,4 +1,6 @@
-# Units Wiki, it has precisely nothing on it at the moment.
+# Theseus Units Wiki
+
+Conventions and notes are on the following pages;
 
 [Config Properties](https://github.com/Theseus-Aegis/Units/wiki/Config-Properties)    
 [Development Notes](https://github.com/Theseus-Aegis/Units/wiki/Development-Notes)    
