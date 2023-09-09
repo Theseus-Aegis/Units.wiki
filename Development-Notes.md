@@ -9,26 +9,35 @@ To facilitate the large amount of content, the process is as simplified as possi
     - **Sampling 100%**
     - Depth of Field to `1` or higher
     - Ambient Occlusion on (Strong/Hard)
-2. Run the following code in Debug Console:
-    ```sqf
-    [0.5, "all", [], [], [
-        "tacu_african_militia",
-        "tacu_african_north",
-        "tacu_african_south",
-        "tacu_baf",
-        "tacu_cartel_greek",
-        "tacu_foreign_legion",
-        "tacu_police",
-        "tacu_proxy_china",
-        "tacu_proxy_russia",
-        "tacu_revolutionaries",
-        "tacu_seven_rings",
-        "tacu_somali",
-        "tacu_taliban",
-        "tacu_vanguard"
-        /* add any new components */
-    ]] spawn BIS_fnc_exportEditorPreviews;
-    ```
+2. Run the following code in Debug Console to:
+    - Generate new class previews:
+        ```sqf
+        [0.5, "all", [], [], [], ["TACU_NewClass"]] spawn BIS_fnc_exportEditorPreviews;
+        ```
+    - Generate new faction previews:
+        ```sqf
+        [0.5, "all", [], [], ["tacu_new_faction"]] spawn BIS_fnc_exportEditorPreviews;
+        ```
+    - Generate all previews:
+        ```sqf
+        [0.5, "all", [], [], [
+            "tacu_african_militia",
+            "tacu_african_north",
+            "tacu_african_south",
+            "tacu_baf",
+            "tacu_cartel_greek",
+            "tacu_foreign_legion",
+            "tacu_police",
+            "tacu_proxy_china",
+            "tacu_proxy_russia",
+            "tacu_revolutionaries",
+            "tacu_seven_rings",
+            "tacu_somali",
+            "tacu_taliban",
+            "tacu_vanguard"
+            /* add any new components */
+        ]] spawn BIS_fnc_exportEditorPreviews;
+        ```
     _Note: Increase `0.5` to `1` or higher if your PC does not render textures quickly enough._
 3. Resize all images to 455x256 and save them in JPG format using [ImageMagick](https://imagemagick.org/index.php):
     ```sh
