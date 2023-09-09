@@ -32,6 +32,7 @@ To facilitate the large amount of content, the process is as simplified as possi
     _Note: Increase `0.5` to `1` or higher if your PC does not render textures quickly enough._
 3. Resize all images to 455x256 and save them in JPG format using [ImageMagick](https://imagemagick.org/index.php):
     ```sh
-    magick convert -resize 455x256 *.png -set filename:fname %t +adjoin '%[filename:fname].jpg'
+    for f in *.png; do magick convert -resize 455x256 $f -set filename:fname %t +adjoin '%[filename:fname].jpg'; done
     ```
+    _Note: `for-loop` instead of `magick convert *.png` due to memory limitations._
 4. Copy all **JPG** format images to `addons/assets/previews/` _(delete all first to avoid retaining any removed classes)_.
