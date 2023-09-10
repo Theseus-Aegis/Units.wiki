@@ -20,7 +20,10 @@ To facilitate the large amount of content, the process is as simplified as possi
         ```
     - Generate all previews:
         ```sqf
-        private _addons = "true" configClasses (configFile >> "CfgPatches") apply {configName _x} select {_x select [0, 5] == "tacu_"};
+        private _addons = "true" configClasses (configFile >> "CfgPatches") apply {configName _x} select {
+            _x select [0, 5] == "tacu_" &&
+            !("faction_overwrites" in _x) /* ignore as it would generate dependency classes */
+        };
         [0.5, "all", [], [], _addons] spawn BIS_fnc_exportEditorPreviews;
         ```
     _Note: Increase `0.5` to `1` or higher if your PC does not render textures quickly enough._
